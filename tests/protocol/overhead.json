@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "measured_at": "2026-12-27T12:55:47Z",
+  "measured_at": "2026-12-28T16:00:43Z",
   "providers": [
     {
       "provider": "mock",
@@ -10,7 +10,7 @@
       "conformance_rate": 1.0,
       "bytes_on_wire": 256,
       "tokens_envelope": 64,
-      "parse_time_ns": 2744,
+      "parse_time_ns": 2594,
       "rolling_median": {
         "window_days": 7,
         "value": 64.0,
@@ -25,7 +25,7 @@
       "conformance_rate": 1.0,
       "bytes_on_wire": 265,
       "tokens_envelope": 67,
-      "parse_time_ns": 24077,
+      "parse_time_ns": 19084,
       "rolling_median": {
         "window_days": 7,
         "value": 67.0,
@@ -40,7 +40,7 @@
       "conformance_rate": 1.0,
       "bytes_on_wire": 129,
       "tokens_envelope": 33,
-      "parse_time_ns": 1061,
+      "parse_time_ns": 1629,
       "rolling_median": {
         "window_days": 7,
         "value": 33.0,
