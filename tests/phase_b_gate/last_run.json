@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "run_id": "2026-12-28T17:26:35Z",
-  "git_sha": "4c05be3",
-  "workflow_run_url": "https://github.com/ChrisAdkin8/atelier/actions/runs/52347131761",
+  "run_id": "2026-12-29T15:33:30Z",
+  "git_sha": "0524790",
+  "workflow_run_url": "https://github.com/ChrisAdkin8/atelier/actions/runs/52553328084",
   "all_passed": true,
   "status": "yellow",
   "calibration_phase": true,
